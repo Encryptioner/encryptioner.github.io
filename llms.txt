@@ -1,0 +1,12 @@
+# Mir Mursalin Ankur
+
+> Lead Full-Stack & AI Engineer | Solution Architect. 7+ years building web, mobile and AI products. Based in Dhaka, Bangladesh.
+
+- Email: mir.ankur.ruet13@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mir-mursalin-ankur
+- GitHub: https://github.com/Encryptioner
+- Resume: https://drive.google.com/file/d/1gJkTLyuS5b4pc2zsU4HWirpcYE5oAQ_v/view?usp=sharing
+
+## Docs
+
+- [Full profile](https://encryptioner.github.io/llms-full.txt): experience, projects, skills, education and writing as one Markdown file
