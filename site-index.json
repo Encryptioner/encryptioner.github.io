@@ -1,272 +1,542 @@
 {
-  "generatedAt": "2026-08-05T04:28:16.760Z",
+  "generatedAt": "2026-12-20T07:12:38.081Z",
   "startUrl": "https://encryptioner.github.io/",
   "pages": [
     "https://encryptioner.github.io/"
   ],
-  "chunkCount": 44,
+  "chunkCount": 89,
   "chunks": [
     {
+      "anchor": "hello-im-mir-mursalin-ankur",
+      "title": "Hello, I'm Mir Mursalin Ankur",
+      "url": "https://encryptioner.github.io/#hello-im-mir-mursalin-ankur",
+      "text": "Hello, I'm Mir Mursalin Ankur Lead Full-Stack & AI Engineer | Solution Architect I lead a team at NerdDevs, building web and mobile products and shaping their AI strategy, from choosing the approach to shipping it. 7+ years in the industry 500K+ users reached Lead engineer at NerdDevs, Dhaka"
+    },
+    {
+      "anchor": "mir-mursalin-ankur",
+      "title": "Mir Mursalin Ankur",
+      "url": "https://encryptioner.github.io/#mir-mursalin-ankur",
+      "text": "Mir Mursalin Ankur Lead Full-Stack & AI Engineer | Solution Architect. 7+ years building web, mobile and AI products. Based in Dhaka, Bangladesh. Email: mir.ankur.ruet13@gmail.com LinkedIn: https://www.linkedin.com/in/mir-mursalin-ankur GitHub: https://github.com/Encryptioner Resume: https://drive.google.com/file/d/1gJkTLyuS5b4pc2zsU4HWirpcYE5oAQ_v/view?usp=sharing"
+    },
+    {
+      "anchor": "about",
+      "title": "Mir Mursalin Ankur — About",
+      "url": "https://encryptioner.github.io/#about",
+      "text": "About Welcome 👋 I'm a Lead Full-Stack & AI Engineer at NerdDevs based in Dhaka, Bangladesh. I'm an enthusiastic problem solver with 7+ years of industry expertise. Leading my team, I deliver high-quality frontend, backend and deployment solutions for web and mobile applications . I also shape AI strategy for products, from choosing the right approach to shipping it. My work impacts 500K+ users. I'm currently working with, Vue (TS) NodeJS & NestJS (TS) Flutter / Firebase React Native (TS) HTML/SCSS TailwindCSS Flask/Django (Python) WebSockets MongoDB/PostgreSQL Redis Shopify AI API integrations (LLM / SLM) AI agent rules, skills, loops & guardrails CI/CD Hi there ✌️ nice to meet you! I'm a Lead Full-Stack & AI Engineer at NerdDevs based in Dhaka, Bangladesh. I'm an enthusiastic Solution Architect and AI Strategist with a passion for solving challenging problems and taking things one step ahead. I'm well acquainted with various web & mobile software development tech & research methods as well as frontend , backend , database , testing and cloud technologies . I have always been a firm believer in solving problems with passion and care for long-term support. Therefore, I strive to follow best software development approach for developers & all stakeholders. For software development, I primarily code in Typescript & Python . For the backend and frontend, I mostly"
+    },
+    {
+      "anchor": "about",
+      "title": "Mir Mursalin Ankur — About",
+      "url": "https://encryptioner.github.io/#about",
+      "text": "use NodeJs , VueJs , MongoDB, and other tools related to this ecosystem. For mobile apps I prefer Flutter . I try to automate the developments with CI/CD and am fluent with the AWS ecosystem . On the AI side, I help teams decide where LLMs genuinely help, then build it: chatbots, embeddings and AI-assisted tools, with the rules, skills, loops and guardrails that keep them reliable. I believe in continuous learning. I learn through multiple blogs, weekly newsletters, and social and tech platforms. It's in my nature to lead my team for betterment. I thrive to learn from people and challenges. I enjoy helping people and sharing my knowledge. With different responsibilities, my scope for competitive programming has reduced. But it is my first love and occasionally solve problems on different platforms. In my free time, I love to travel 🌏, play cricket 🏏, read books 📖, watch movies 🎥, listen to songs 🎵, explore neighborhoods through food, and occasionally bring out my inner photographer 📸. Also, did someone say hiking? 🏔️"
+    },
+    {
+      "anchor": "skills",
+      "title": "Mir Mursalin Ankur — Skills",
+      "url": "https://encryptioner.github.io/#skills",
+      "text": "Skills Language: Typescript, JavaScript, C/C++, Python, Go, Dart, Java, PHP Backend: NodeJS, ExpressJS, WebSocket, Logger, NestJS, Tensorflow, Flask, Django, Laravel, REST APIs, Microservices, BullMQ Frontend: VueJS (2 & 3), BackboneJS, React JS, Tailwind CSS, Vuetify, Redux, Bootstrap, jQuery, WebRTC, Webpack, Vite, Material UI, CSS, HTML, Bower, Babel, i18n Mobile Apps: Flutter, React Native, Java (Android), Firebase, App Store, Play Store, Android, iOS, Push Notification Databases: MongoDB, MySQL, PostgreSQL, SQLite, Redis, Blockchain Tools: Shopify, Agile (Scrum), Git, pnpm, Yarn, npm, ESLint, Figma, Canva, Slack, Postman, Grunt, Jupyter, Latex, VScode, Matlab CI/CD: AWS, Heroku, Render, Jenkins, Nginx, Jira, Trello, Bitbucket, GitHub, Bash, SSH, Kubernetes, Datadog Environment: Docker, Unix Testing: Jest, Mocha"
+    },
+    {
+      "anchor": "lead-software-engineer-full-stack-nerddevs-ltd-january-2024-",
+      "title": "Mir Mursalin Ankur — Experience — Lead Software Engineer (Full-Stack), NerdDevs ",
+      "url": "https://encryptioner.github.io/#lead-software-engineer-full-stack-nerddevs-ltd-january-2024-",
+      "text": "Lead Software Engineer (Full-Stack), NerdDevs Ltd. (January 2024 - Present) Responsibilities: • Lead multiple high-impact projects from concept to production • Design scalable architectures and establish engineering standards • Conduct technical sessions and mentor junior developers and interns Impact: • Delivered platforms serving 250K+ students • Implemented zero-downtime deployment standards • Led comprehensive system migrations and modernization efforts • Presented technical sessions on automation and application development"
+    },
+    {
+      "anchor": "senior-software-engineer-full-stack-nerddevs-ltd-january-202",
+      "title": "Mir Mursalin Ankur — Experience — Senior Software Engineer (Full-Stack), NerdDev",
+      "url": "https://encryptioner.github.io/#senior-software-engineer-full-stack-nerddevs-ltd-january-202",
+      "text": "Senior Software Engineer (Full-Stack), NerdDevs Ltd. (January 2022 - December 2023) Responsibilities: • Design scalable architectures and lead requirement analysis • Guide teams through complex project implementations • Define engineering standards and conduct code reviews Impact: • Launched AI-powered platforms serving 200k+ users • Pioneered embeddable AI chat widgets for multi-company deployment • Delivered professional mobile applications to App Store and Play Store • Established comprehensive testing infrastructure and CI/CD pipelines"
+    },
+    {
+      "anchor": "software-engineer-full-stack-nerddevs-ltd-march-2019---decem",
+      "title": "Mir Mursalin Ankur — Experience — Software Engineer (Full-Stack), NerdDevs Ltd. ",
+      "url": "https://encryptioner.github.io/#software-engineer-full-stack-nerddevs-ltd-march-2019---decem",
+      "text": "Software Engineer (Full-Stack), NerdDevs Ltd. (March 2019 - December 2021) Responsibilities: • Explore diverse projects across multiple technology stacks • Work on both legacy systems and greenfield projects • Deliver maintainable solutions aligned with business needs Impact: • Built comprehensive government traffic management solutions • Led comprehensive modernization of old ERP systems • Built real-time collaboration platforms during pandemic • Created comprehensive e-commerce platform from scratch"
+    },
+    {
+      "anchor": "biddaan-2025---present",
+      "title": "Mir Mursalin Ankur — Company projects — Biddaan (2025 - Present)",
+      "url": "https://encryptioner.github.io/#biddaan-2025---present",
+      "text": "Biddaan (2025 - Present) NerdDevs, Dhaka As team lead, transformed existing project into a scalable company product supporting broader audience. Biddaan features multi-company support, subscription plans tied with feature toggles, and seamless delivery. Designed comprehensive admin systems with company payment management, SEO handling for student portals, and subscription-based feature access. Led product decisions and UI/UX flow while maintaining bridge between development, marketing, and support teams. Implemented type safety with comprehensive TypeScript definitions, performance optimization with memory management, and AI-supported marking quizzes for enhanced user experience. Tech: TypeScript, Node.js, Express, Vue 3, React, MongoDB, PostgreSQL, CI/CD, S3, CloudFront, Multi-Company Architecture, Subscription Plans, Feature Toggles, SEO Management, Payment System, Team Lead, Product Management More: https://biddaan.com/"
+    },
+    {
+      "anchor": "ai-chat-bot---shopify-others-2025---present",
+      "title": "Mir Mursalin Ankur — Company projects — AI Chat Bot - Shopify & Others (2025 - P",
+      "url": "https://encryptioner.github.io/#ai-chat-bot---shopify-others-2025---present",
+      "text": "AI Chat Bot - Shopify & Others (2025 - Present) NerdDevs, Dhaka As team lead, guided multiple chatbot related project from start to finish, conducting R&D for optimal approach. Order Genie is a pluggable & trainable AI chatbot system designed for Shopify stores. Initially planned WhatsApp integration, but pivoted to AI solution due to API pricing and setup complexity. Built sample chat widget extension for customer interactions, implemented chat backend with testing and streaming response support. Developed file upload system for AI training, knowledge base modification options, and comprehensive admin embedded app. Added MCP integration with Bitbucket and thorough documentation for future development. I've worked on another AI Chat Bot project, where any company related data can be used to train and easily pluggable to any website by simple source script Tech: TypeScript, Node.js, PNPM Workspaces, Shopify Extensions, AI Integration, Chat Widget, File Upload, Knowledge Base, Streaming Response, R&D, MCP Integration, Bitbucket MCP, Pluggable, Trainable, Team Lead More: https://www.getordergenie.com/"
+    },
+    {
+      "anchor": "ai-mate---gpt-chatpixelscraft-february-2023---december-2024",
+      "title": "Mir Mursalin Ankur — Company projects — AI Mate - GPT chatPixelsCraft (February ",
+      "url": "https://encryptioner.github.io/#ai-mate---gpt-chatpixelscraft-february-2023---december-2024",
+      "text": "AI Mate - GPT chat PixelsCraft (February 2023 - December 2024) NerdDevs, Dhaka As a leading member of a motivated team, worked on key challenges of these apps to reach thousands of active users. AI Mate - GPT chat is an advanced AI chat assistant powered by chatGPT. I have worked on developing this project from scratch. Solved various challenges for fronted, backend, deployment, and release using `Flutter`, `VueJS`,` NodeJs`, `Firebase`, `WebSocket`, `Pipeline`, `AWS`, `Nginx`, `Play Store`, `App Store`, etc. The implementation is battle-tasted with growing subscribed users with an easily maintainable codebase. PixelsCraft minimizes designing pain for logos, festival cards, artwork, memes, etc. with AI image generator from simple texts. My work and guidance helped the team to quickly ship the app to end users using cutting-edge technologies and best practices. Tech: TypeScript, JavaScript, Flutter, Dart, NodeJS, ExpressJS, MongoDB, Redis, Artificial Intelligence, iOS, App Store, Push Notifications, VueJS 3, Tailwind CSS, AWS, S3, CloudFront, Nginx, CI/CD, Anonymous Login, Graphics Design, Best Practices More: https://play.google.com/store/apps/dev?id=6373554246189146920&hl=en_US"
+    },
+    {
+      "anchor": "bd-gas---admin-portal-2024---2025",
+      "title": "Mir Mursalin Ankur — Company projects — BD Gas - Admin Portal (2024 - 2025)",
+      "url": "https://encryptioner.github.io/#bd-gas---admin-portal-2024---2025",
+      "text": "BD Gas - Admin Portal (2024 - 2025) BGFCL, Bangladesh As team lead, analyzed complex manual gas field reporting processes across multiple fields for Bangladesh Gas Fields Company Limited (BGFCL) . When budget constraints emerged, we successfully adapted to deliver a hybrid reporting system that enhanced existing Excel workflows while adding multi-admin capabilities and automated reporting features for Bangladesh's gas field operations. Developed comprehensive Excel sheet generation system with .NET 8 integration for gas field data processing, including reference sheet validation and multiple sheet upload capabilities. Built advanced admin dashboard with real-time report status, download functionality, and role-based navigation for operation admins and site admins. Designed robust daily data entry forms for multiple gas fields (Bakhrabad, Habiganj, Meghna, Titas, Narsingdi) with validation. Implemented sophisticated queue handling system using BullMQ for Excel processing with proper error handling, loading states, and file management for production stability. Tech: TypeScript, Node.js, Express, Vue 3, MongoDB, Redis, .NET 8, BullMQ, AWS S3, Excel Automation, Team Lead"
+    },
+    {
+      "anchor": "ft-education-december-2023---present",
+      "title": "Mir Mursalin Ankur — Company projects — FT Education (December 2023 - Present)",
+      "url": "https://encryptioner.github.io/#ft-education-december-2023---present",
+      "text": "FT Education (December 2023 - Present) NerdDevs, Dhaka As a leading member of this ed-tech project, planned & built up this multi-role service for students, guardians, teachers & moderators from ground. Fahad's Tutorial is an educational platform loved by thousands. After R&D and discussion with different stakeholders, we've designed the service to stand out from other platform in look and feel. Latest technology is used to support for continuous improvement to match ongoing demand of users. Multi-Admin role is handled for content management, student management, payment overview with security, reliability and fast availability in mind. Tech: TypeScript, JavaScript, NodeJS, ExpressJS, MongoDB, VueJS 3, Tailwind CSS, AWS, S3, CloudFront, Nginx, CI/CD, Puppeteer, Mailgun, OTP Login, Payment, SSLCOMMERZ, Leadership More: https://www.ft.education/"
+    },
+    {
+      "anchor": "ai-chat-40-geniussecond-line-2nd-phone-numbersecond-texting-",
+      "title": "Mir Mursalin Ankur — Company projects — AI Chat 4.0: GeniusSecond Line 2nd Phone",
+      "url": "https://encryptioner.github.io/#ai-chat-40-geniussecond-line-2nd-phone-numbersecond-texting-",
+      "text": "AI Chat 4.0: Genius Second Line 2nd Phone Number Second Texting Number (December 2022 - Present) NerdDevs, Dhaka As a key member of an amazing team, worked on the backend of these iOS apps which are downloaded and loved by millions of happy users. AI Chat 4.0: Genius unleashes the power of ChatGPT to users with extended facilities. I have worked on building the backend of this project from the ground to scale multiple servers and deal with immediate responses for growing subscribers. My team also did frontend, backend and deployment of the admin web app which helped the client to expand the app even more. Second Line 2nd Phone Number & Second Texting Number helps iOS users maintain a second phone number for calling and texting. I worked on integrating typescript and other technologies which helped maintain the codebase, scale better, and secure usage. Tech: TypeScript, JavaScript, WebSocket, NodeJS, ExpressJS, MongoDB, Redis, Artificial Intelligence, iOS, App Store, Push Notifications, VueJS 3, Tailwind CSS, Anonymous Login, Clean Code More: https://apps.apple.com/us/developer/alloy-studios/id1274216318"
+    },
+    {
+      "anchor": "daency-june-2020---december-2022",
+      "title": "Mir Mursalin Ankur — Company projects — Daency (June 2020 - December 2022)",
+      "url": "https://encryptioner.github.io/#daency-june-2020---december-2022",
+      "text": "Daency (June 2020 - December 2022) NerdDevs, Dhaka Collaborating with scrum teammates and international clients, built this multi-user live group dance platform for mobile and web users from scratch. During COVID, it helped users to stay motivated with groups of enthusiastic dancers. We've implemented cross-platform online chat, and group dancing with the instructor & and moderator with the immediate scoring system using `WebSocket` and `WebRTC`. `Stripe` was used for global payment subscriptions. There was an admin part for monitoring and support. `Testing` and `CI/CD` helped the project scale better. Tech: TypeScript, VueJS 2, Vuetify, NodeJS, ExpressJS, WebSocket, MongoDB, Redis, Docker, Jest, Class Validator, Jenkins, Online Payments, Stripe, CI/CD, Google, FB, WeChat Login, Agile Methodology More: https://www.youtube.com/@daency1020"
+    },
+    {
+      "anchor": "daily-stocks-january-2022---november-2023",
+      "title": "Mir Mursalin Ankur — Company projects — Daily Stocks (January 2022 - November 20",
+      "url": "https://encryptioner.github.io/#daily-stocks-january-2022---november-2023",
+      "text": "Daily Stocks (January 2022 - November 2023) NerdDevs, Dhaka As a part of an amazing team, built this progressive stock notification web and mobile app from the ground to notify desired changes in stock price. Any person who is interested in stock can use the app to check the stock price, plan to sell or buy specific stocks, and many more. The web app is built with `Vue (Typescript)` and `Tailwind CSS`. The mobile app is built with `Java`. The backend uses `Typescript`, `NodeJS`, `Flask` etc. My responsibilities allowed the projects to develop with cutting-edge technologies, and deploy immediately with `pipeline` and `reverse proxy` in `AWS server` and `S3 buckets`. Final releases for end users are done after extensive testing. Tech: TypeScript, VueJS 3, Tailwind CSS, NodeJS, ExpressJS, Flask, MongoDB, Push Notifications, CI/CD, AWS, Nginx, Docker, Redis, Jest, Java, Play Store, Google Tag, Facebook login More: https://www.facebook.com/DailyStocksInfo"
+    },
+    {
+      "anchor": "bikribatta-may-2019---december-2022",
+      "title": "Mir Mursalin Ankur — Company projects — Bikribatta (May 2019 - December 2022)",
+      "url": "https://encryptioner.github.io/#bikribatta-may-2019---december-2022",
+      "text": "Bikribatta (May 2019 - December 2022) NerdDevs, Dhaka With the guidance of senior engineers, this in-house ERP and e-commerce solution with online/offline sell, account, report, HR, and many more solutions has a multi-level user hierarchy with different authentication and menus I have worked on building numerous features for online and offline solutions. Used `ElectronJs` for making offline apps. `Java` for mobile app. `Go` for faster calculations. With my implementation, the project supports different languages and custom changes with little change in settings and configurations. Tech: BackboneJS, ElectronJS, VueJS, i18n, NodeJS, ExpressJS, Go, Docker, Bootstrap, JQuery, Grunt, Bower, Mocha, E-Commerce, SSLCOMMERZ, Play Store Demo: https://app.bikribatta.com/signup | More: https://bikribatta.com/"
+    },
+    {
+      "anchor": "public-websites-2026",
+      "title": "Mir Mursalin Ankur — Personal projects — Public Websites (2026)",
+      "url": "https://encryptioner.github.io/#public-websites-2026",
+      "text": "Public Websites (2026) Umbrella GitHub Pages hub that hosts multiple small, focused web apps under one deployment. Features a directory grid of small apps including the DPDC Bill Viewer (every DPDC electricity bill in the browser), an 'Any Page' viewer that renders any public HTML URL for presentation or demo, a Showcase of broader work, and a Blog & Presentations section. Tech: Vanilla JavaScript, HTML, CSS, ES Modules, GitHub Pages, GitHub Actions, Static Site, Any Page Viewer Demo: https://encryptioner.github.io/public-websites/ | Code: https://github.com/Encryptioner/public-websites"
+    },
+    {
+      "anchor": "branchdiff-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — BranchDiff (2025)",
+      "url": "https://encryptioner.github.io/#branchdiff-2025",
+      "text": "BranchDiff (2025) Visual git diff viewer that runs entirely in your browser. Compare branches, files, and commits with AI-supported code review, persistent threads, and GitHub & Bitbucket sync. 100% local with no cloud dependency and zero telemetry — your code never leaves your machine. Tech: TypeScript, React, SQLite, AI Code Review, Git, GitHub, Bitbucket, Developer Tools Demo: https://encryptioner.github.io/branchdiff-releases/ | Code: https://github.com/Encryptioner/branchdiff-releases/"
+    },
+    {
+      "anchor": "browser-ide-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — Browser IDE (2025)",
+      "url": "https://encryptioner.github.io/#browser-ide-2025",
+      "text": "Browser IDE (2025) Full-featured VS Code alternative running entirely in the browser with AI capabilities. Provides a familiar development environment with file management, syntax highlighting, and intelligent code assistance — no installation required. Tech: TypeScript, React, Monaco Editor, AI, WebContainer, Vite, Developer Tools Demo: https://encryptioner.github.io/browser-ide/ | Code: https://github.com/Encryptioner/browser-ide"
+    },
+    {
+      "anchor": "cloudnest-2026",
+      "title": "Mir Mursalin Ankur — Personal projects — CloudNest (2026)",
+      "url": "https://encryptioner.github.io/#cloudnest-2026",
+      "text": "CloudNest (2026) Unified dashboard that aggregates multiple Google Drive accounts into a single storage pool. Browse, search, and manage files across all connected drives from one clean interface — runs entirely in the browser. Tech: TypeScript, React, Google Drive API, Cloud Storage, Vite, TailwindCSS Demo: https://encryptioner.github.io/CloudNest/ | Code: https://github.com/Encryptioner/CloudNest"
+    },
+    {
+      "anchor": "coding-challenges-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — Coding Challenges (2025)",
+      "url": "https://encryptioner.github.io/#coding-challenges-2025",
+      "text": "Coding Challenges (2025) Comprehensive collection of coding challenges designed to build practical programming skills. Features structured problems with solutions, covering algorithms, data structures, and real-world patterns. Tech: JavaScript, Algorithms, Data Structures, Problem Solving, Education Demo: https://encryptioner.github.io/coding-challenges/ | Code: https://github.com/Encryptioner/coding-challenges"
+    },
+    {
+      "anchor": "local-whisper-private-chat-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — Local Whisper: Private Chat (2025)",
+      "url": "https://encryptioner.github.io/#local-whisper-private-chat-2025",
+      "text": "Local Whisper: Private Chat (2025) Browser-based AI chat assistant that runs Large Language Models entirely in the browser using WebAssembly. Features privacy-focused, offline-capable AI system with plug-and-play embed functionality for seamless website integration. Tech: React, TypeScript, WebAssembly, AI/ML, Vite, Radix UI, Wllama, LLM Demo: https://encryptioner.github.io/private-chat/ | Code: https://github.com/Encryptioner/private-chat"
+    },
+    {
+      "anchor": "html-to-pdf-generator-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — HTML to PDF Generator (2025)",
+      "url": "https://encryptioner.github.io/#html-to-pdf-generator-2025",
+      "text": "HTML to PDF Generator (2025) Modern, framework-agnostic library for converting HTML content to professional multi-page PDFs with smart pagination and rich features. Published on NPM as @encryptioner/html-to-pdf-generator with TypeScript support, automatic page breaks, custom headers/footers, and comprehensive documentation. Tech: TypeScript, NPM Package, PDF Generation, HTML2Canvas, jsPDF, Smart Pagination, Vite, Framework Agnostic Demo: https://www.npmjs.com/package/@encryptioner/html-to-pdf-generator | Code: https://github.com/Encryptioner/html-to-pdf-generator"
+    },
+    {
+      "anchor": "markdown-to-slide-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — Markdown to Slide (2025)",
+      "url": "https://encryptioner.github.io/#markdown-to-slide-2025",
+      "text": "Markdown to Slide (2025) Modern browser-based presentation platform that transforms Markdown content into professional slide decks with real-time editing, PDF export capabilities, and PWA functionality for seamless offline use. Tech: Next.js, React, TypeScript, TailwindCSS, PWA, PDF, Markdown, Vite Demo: https://encryptioner.github.io/markdown-to-slide/ | Code: https://github.com/Encryptioner/markdown-to-slide"
+    },
+    {
+      "anchor": "linkedinify-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — LinkedInify (2025)",
+      "url": "https://encryptioner.github.io/#linkedinify-2025",
+      "text": "LinkedInify (2025) Privacy-first Progressive Web App that converts Markdown content into LinkedIn-ready posts with rich text editor for easy co-editing. Built with modern modular JavaScript architecture, delivering comprehensive social media content creation tool with offline capabilities. Tech: Vanilla JavaScript, Vite, PWA, Markdown, Workbox, Vitest, ESLint, AI Demo: https://encryptioner.github.io/linkedinify | Code: https://github.com/Encryptioner/linkedinify"
+    },
+    {
+      "anchor": "de-encrypt-hub-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — De-Encrypt Hub (2025)",
+      "url": "https://encryptioner.github.io/#de-encrypt-hub-2025",
+      "text": "De-Encrypt Hub (2025) Comprehensive browser-based encryption and decryption toolkit with educational components and intuitive UI. Features complete cryptographic foundation with AES, DES, TripleDES, Rabbit, and RC4 algorithms, plus step-by-step animation system for learning. Tech: React, TypeScript, Vite, shadcn/ui, TailwindCSS, Cryptography, Web Crypto API, CryptoJS Demo: https://encryptioner.github.io/de-encrypt-hub/ | Code: https://github.com/Encryptioner/de-encrypt-hub"
+    },
+    {
+      "anchor": "photo-watermark-remover-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — Photo Watermark Remover (2025)",
+      "url": "https://encryptioner.github.io/#photo-watermark-remover-2025",
+      "text": "Photo Watermark Remover (2025) Production-ready browser PWA that removes watermarks from images using OpenCV.js running entirely in WebAssembly — no uploads, no servers, 100% private. Features Navier-Stokes inpainting for seamless removal, automatic detection via brightness thresholding, batch processing, and ZIP download. Tech: TypeScript, React 18, Vite, OpenCV.js, WebAssembly, Zustand, Tailwind CSS, shadcn/ui, PWA, Computer Vision Demo: https://encryptioner.github.io/coding-challenges/ex-07-photo-watermark-remover/preview.html | Code: https://github.com/Encryptioner/coding-challenges"
+    },
+    {
+      "anchor": "ccsh-shell-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — CCSH Shell (2025)",
+      "url": "https://encryptioner.github.io/#ccsh-shell-2025",
+      "text": "CCSH Shell (2025) Unix-like shell implementation built from scratch in C. Covers fundamental systems programming concepts including process management, signal handling, pipes, redirections, and built-in commands. Tech: C, Systems Programming, Unix, Shell, Makefile, POSIX Code: https://github.com/Encryptioner/ccsh-shell"
+    },
+    {
+      "anchor": "django-learning-platform-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — Django Learning Platform (2025)",
+      "url": "https://encryptioner.github.io/#django-learning-platform-2025",
+      "text": "Django Learning Platform (2025) Modern Django 5.1 example application with a code quality focus. Covers Django REST Framework, authentication, database models, testing, and containerized deployment practices. Tech: Python, Django 5.1, REST Framework, PostgreSQL, Docker, Pytest Code: https://github.com/Encryptioner/django-example-app"
+    },
+    {
+      "anchor": "laravel-learning-platform-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — Laravel Learning Platform (2025)",
+      "url": "https://encryptioner.github.io/#laravel-learning-platform-2025",
+      "text": "Laravel Learning Platform (2025) Comprehensive Laravel example application with commit-based learning approach. Features modern PHP development practices, complete MVC architecture, database migrations, authentication, and testing foundation for effective skill development in Laravel ecosystem. Tech: Laravel, PHP, Blade, MySQL, Composer, PHPUnit, Eloquent ORM, MVC Code: https://github.com/Encryptioner/laravel-example-app"
+    },
+    {
+      "anchor": "building-management-system-2025",
+      "title": "Mir Mursalin Ankur — Personal projects — Building Management System (2025)",
+      "url": "https://encryptioner.github.io/#building-management-system-2025",
+      "text": "Building Management System (2025) Complete building management solution for apartment complexes. Manage residents, flats, and bills with import/export, PDF/image download. Features multi-language support (English and Bangla), flexible billing options, professional PDF export, and offline PWA capabilities with auto-save functionality. Tech: Astro, React, TypeScript, TailwindCSS, PWA, PDF, jsPDF, Multi-Language Demo: https://encryptioner.github.io/building-management/ | Code: https://github.com/Encryptioner/building-management"
+    },
+    {
+      "anchor": "fish-boat-game-2024",
+      "title": "Mir Mursalin Ankur — Personal projects — Fish & Boat Game (2024)",
+      "url": "https://encryptioner.github.io/#fish-boat-game-2024",
+      "text": "Fish & Boat Game (2024) Modern take on the classic Snakes & Ladders board game with a nautical theme. Built as a Progressive Web App for offline play, featuring multiplayer support and smooth animations. Tech: JavaScript, PWA, Canvas, Game Development, Service Worker, Web App Manifest Demo: https://encryptioner.github.io/fish-boat-ludu/ | Code: https://github.com/Encryptioner/fish-boat-ludu"
+    },
+    {
+      "anchor": "vue3-boilerplate-july-2022---october-2022",
+      "title": "Mir Mursalin Ankur — Personal projects — Vue3 Boilerplate (July 2022 - October 2",
+      "url": "https://encryptioner.github.io/#vue3-boilerplate-july-2022---october-2022",
+      "text": "Vue3 Boilerplate (July 2022 - October 2022) A starter template website for VueJS 3 with Vite and Tailwind CSS with multiple home page demos. Written in Typescript and built and deployed using GitHub action. Tech: VueJS 3, Typescript, Vite, Tailwind CSS, pnpm, Vitest, Pinia, Github Action Demo: https://encryptioner.github.io/frontend-vue3-boilerplate/ | Code: https://github.com/Encryptioner/frontend-vue3-boilerplate"
+    },
+    {
+      "anchor": "demo-site-august-2021---november-2022",
+      "title": "Mir Mursalin Ankur — Personal projects — Demo Site (August 2021 - November 2022)",
+      "url": "https://encryptioner.github.io/#demo-site-august-2021---november-2022",
+      "text": "Demo Site (August 2021 - November 2022) A demo site having user signup, login, account, settings, admin panel, etc. is primarily built using Vue.js in the frontend, NestJS in the backend, and numerous other tools. Tech: NestJS, VueJS, Typescript, MongoDB, Docker, Redis, Heroku, Jest Demo: https://typescript-boilerplate-0.herokuapp.com/"
+    },
+    {
+      "anchor": "facial-expression-recognition-based-on-lbp-and-cnn-a-compara",
+      "title": "Mir Mursalin Ankur — Personal projects — Facial Expression Recognition Based on ",
+      "url": "https://encryptioner.github.io/#facial-expression-recognition-based-on-lbp-and-cnn-a-compara",
+      "text": "Facial Expression Recognition Based on LBP and CNN : A Comparative Study Using SVM Classifier (January 2019 - February 2019) Graduation thesis work. It recognizes 6 facial image expressions from multiple datasets using multiple SVM classifiers. I contributed code to the 2020 GitHub Archive Program by sharing this thesis project publicly. Tech: Machine Learning, Artificial Intelligence, Neural Network, Image Recognition, Python, Kaggle Dataset Code: https://github.com/Encryptioner/Thesis-FER-based-on-LBP-CNN-on-SVM"
+    },
+    {
+      "anchor": "text-bomb-january-2019---february-2019",
+      "title": "Mir Mursalin Ankur — Personal projects — Text Bomb (January 2019 - February 2019",
+      "url": "https://encryptioner.github.io/#text-bomb-january-2019---february-2019",
+      "text": "Text Bomb (January 2019 - February 2019) Web Chatting Application with user registration, login, updating profile, chatting, hourly updates of new users, and email verification using Django, celery, etc. Tech: Python, Django, Celery, Docker, Redis, PostgreSQL Code: https://github.com/Encryptioner/Text-Bomb"
+    },
+    {
+      "anchor": "e-examination-november-2017---january-2018",
+      "title": "Mir Mursalin Ankur — Personal projects — E-Examination (November 2017 - January ",
+      "url": "https://encryptioner.github.io/#e-examination-november-2017---january-2018",
+      "text": "E-Examination (November 2017 - January 2018) Online-based examination system with admin panel to control exams, user profile, and ranking system. Written in PHP, MySQL & Javascript Tech: HTML, CSS, PHP, JavaScript, MYSQL Code: https://github.com/Encryptioner/E-Examination"
+    },
+    {
+      "anchor": "baghbondi-game-november-2015---december-2015",
+      "title": "Mir Mursalin Ankur — Personal projects — Baghbondi Game (November 2015 - Decembe",
+      "url": "https://encryptioner.github.io/#baghbondi-game-november-2015---december-2015",
+      "text": "Baghbondi Game (November 2015 - December 2015) Two players popular board game with attractive menus with different options and good user interfaces. Tech: Java, Eclipse"
+    },
+    {
+      "anchor": "advanced-certificate-for-management-professionals-acmp-40-in",
+      "title": "Mir Mursalin Ankur — Education — Advanced Certificate for Management Professiona",
+      "url": "https://encryptioner.github.io/#advanced-certificate-for-management-professionals-acmp-40-in",
+      "text": "Advanced Certificate for Management Professionals (ACMP 4.0), Institute of Business Administration, University of Dhaka (Mar 2025 - Jun 2025) An executive training program designed for experienced IT professionals to prepare them for the Industrial Revolution 4.0 Short Intake-7 proved to be highly effective"
+    },
+    {
+      "anchor": "bachelor-of-science-in-computer-science-engineering-rajshahi",
+      "title": "Mir Mursalin Ankur — Education — Bachelor of Science in Computer Science & Engin",
+      "url": "https://encryptioner.github.io/#bachelor-of-science-in-computer-science-engineering-rajshahi",
+      "text": "Bachelor of Science in Computer Science & Engineering, Rajshahi University of Engineering & Technology, Rajshahi (RUET) (April 2014 - December 2018) Problem Solving: Leetcode , UVa , LightOJ , Codeforces Courses: Data Structures, OOP, Algorithms, Software Engineering, Computer Networks, Artificial Intelligence etc. CGPA: 3.25/4.0"
+    },
+    {
+      "anchor": "multiple-specializations-coursera-2017---2020",
+      "title": "Mir Mursalin Ankur — Certifications — Multiple Specializations, Coursera (2017 -",
+      "url": "https://encryptioner.github.io/#multiple-specializations-coursera-2017---2020",
+      "text": "Multiple Specializations, Coursera (2017 - 2020) Deep Learning Specialization Agile Development Specialization Big Data Specialization"
+    },
+    {
+      "anchor": "multiple-technologies-sololearn-2018---2024",
+      "title": "Mir Mursalin Ankur — Certifications — Multiple Technologies, Sololearn (2018 - 2",
+      "url": "https://encryptioner.github.io/#multiple-technologies-sololearn-2018---2024",
+      "text": "Multiple Technologies, Sololearn (2018 - 2024) Angular, NestJS, SQL Go, Java, PHP, C# Machine Learning"
+    },
+    {
+      "anchor": "writing",
+      "title": "Mir Mursalin Ankur — Writing",
+      "url": "https://encryptioner.github.io/#writing",
+      "text": "Writing Ankur's Writings DEV Community Medium"
+    },
+    {
+      "anchor": "competitive-programming",
+      "title": "Mir Mursalin Ankur — Competitive programming",
+      "url": "https://encryptioner.github.io/#competitive-programming",
+      "text": "Competitive programming LeetCode Codeforces UVa ACM ICPC Regional '15, '16 NCPC Preliminary 2015-'17"
+    },
+    {
       "anchor": "root",
-      "title": "Mursalin Ankur | Lead Full-Stack and AI Engineer | Portfolio",
+      "title": "Mir Mursalin Ankur — Competitive programming",
       "url": "https://encryptioner.github.io/#root",
       "text": "On this page Landing Highlights Work Company Projects Biddaan AI Chat Bot - Shopify & Others AI Mate - GPT chat & PixelsCraft BD Gas - Admin Portal FT Education AI Chat 4.0: Genius & Second Line 2nd Phone Number & Second Texting Number Daency Daily Stocks Bikribatta Personal Projects Public Websites BranchDiff Browser IDE CloudNest Coding Challenges Local Whisper: Private Chat HTML to PDF Generator Markdown to Slide LinkedInify De-Encrypt Hub Photo Watermark Remover CCSH Shell Django Learning Platform Laravel Learning Platform Building Management System Fish & Boat Game Vue3 Boilerplate Demo Site Facial Expression Recognition Based on LBP and CNN : A Comparative Study Using SVM Classifier Text Bomb E-Examination Baghbondi Game About Education Certifications Experience Skills Extra Curricular Blog Competitive Programming Landing On this page × Landing Highlights Work Company Projects Biddaan AI Chat Bot - Shopify & Others AI Mate - GPT chat & PixelsCraft BD Gas - Admin Portal FT Education AI Chat 4.0: Genius & Second Line 2nd Phone Number & Second Texting Number Daency Daily Stocks Bikribatta Personal Projects Public Websites BranchDiff Browser IDE CloudNest Coding Challenges Local Whisper: Private Chat HTML to PDF Generator Markdown to Slide LinkedInify De-Encrypt Hub Photo Watermark Remover CCSH Shell Django Learning Platform Laravel Learning Platform Building Management System Fish & Boat Game Vue3 Boilerplate Demo Site"
     },
     {
       "anchor": "root",
-      "title": "Mursalin Ankur | Lead Full-Stack and AI Engineer | Portfolio",
+      "title": "Mir Mursalin Ankur — Competitive programming",
       "url": "https://encryptioner.github.io/#root",
-      "text": "Facial Expression Recognition Based on LBP and CNN : A Comparative Study Using SVM Classifier Text Bomb E-Examination Baghbondi Game About Education Certifications Experience Skills Extra Curricular Blog Competitive Programming Mursalin Ankur Lead Full-Stack and AI Engineer Highlights Work About Resume"
+      "text": "Facial Expression Recognition Based on LBP and CNN : A Comparative Study Using SVM Classifier Text Bomb E-Examination Baghbondi Game About Education Certifications Experience Skills Extra Curricular Blog Competitive Programming Mursalin Ankur Lead Full-Stack & AI Engineer | Solution Architect Highlights Work About Resume"
     },
     {
-      "anchor": "hello-im-mir-mursalin-ankur",
-      "title": "Hello, I'm Mir Mursalin Ankur",
-      "url": "https://encryptioner.github.io/#hello-im-mir-mursalin-ankur",
-      "text": "Hello, I'm Mir Mursalin Ankur Welcome 👋 I'm a Lead Full-Stack and AI Engineer at NerdDevs based in Dhaka, Bangladesh. I'm an enthusiastic problem solver with 7+ years of industry expertise. Leading my team, I deliver high-quality frontend, backend and deployment solutions for web and mobile applications . My work impacts 500K+ users. I'm currently working with, Vue (TS) NodeJS & NestJS (TS) Flutter / Firebase React Native (TS) HTML/SCSS TailwindCSS Flask/Django (Python) WebSockets MongoDB/PostgreSQL Redis Shopify CI/CD Resume"
+      "anchor": "menu-list-17-menuitem-7",
+      "title": "Mir Mursalin Ankur — Competitive programming",
+      "url": "https://encryptioner.github.io/#menu-list-17-menuitem-7",
+      "text": "Auto (changes as you scroll)"
     },
     {
       "anchor": "sliders",
-      "title": "Hello, I'm Mir Mursalin Ankur",
+      "title": "Mir Mursalin Ankur — Hello, I'm Mir Mursalin AnkurHello, I'm Mir Mursalin Ankur",
       "url": "https://encryptioner.github.io/#sliders",
       "text": "Highlights A showcase of my professional and personal development highlights Brief Company All Personal Blog Presentations Complete collection of personal and professional work Visual portfolio metrics through charts and infographics Graphical Highlights Visual Charts & Infographics Professional project achievements and milestones at NovoDigital Project Highlights ND Portfolio Professional Projects Annual accomplishments and growth milestones at NovoDigital Yearly Highlights ND Timeline Annual Achievements Personal development projects and open source contributions Personal Projects Personal Open Source Projects Personal development milestones and skill acquisition timeline Personal Timeline Growth Learning Journey Visual git diff viewer in your browser with AI-supported code review — no data leaves your machine BranchDiff Developer Tools 100% Local · No Cloud Full-featured VS Code alternative running entirely in browser with AI capabilities Browser IDE Developer Tools VS Code in Browser Unified dashboard aggregating multiple Google Drive accounts into a single storage pool CloudNest Cloud Multi-Drive Storage Comprehensive collection of coding challenges designed to build practical programming skills Coding Challenges Education Practice & Learn Browser PWA removing watermarks using OpenCV.js + WebAssembly — privacy-friendly, offline-capable Photo Watermark Remover Computer Vision 100% Client-Side Browser-based AI chat running LLM with WebAssembly Local Whisper AI AI WebAssembly LLM Modern library for converting HTML to professional multi-page PDFs with smart pagination HTML to PDF Generator NPM Package Multi-page PDF Multi-company educational platform with subscriptions"
     },
     {
       "anchor": "sliders",
-      "title": "Hello, I'm Mir Mursalin Ankur",
+      "title": "Mir Mursalin Ankur — Hello, I'm Mir Mursalin AnkurHello, I'm Mir Mursalin Ankur",
       "url": "https://encryptioner.github.io/#sliders",
       "text": "Biddaan Platform Multi-tenant Vue 3 Platform AI-powered chat platform with real-time audio features AI Mate Platform Scale 200k+ Users Large-scale education platform serving 80k+ students FT Education Education 80k+ Students Gas field admin portal with Excel automation and BullMQ queue for Bangladesh's national gas fields BD Gas Portal Government Excel Automation Modern presentation platform with Markdown to PDF Markdown to Slide Innovation PWA Platform Unix-like shell implementation from scratch in C CCSH Shell Systems C Programming Convert Markdown to LinkedIn posts with AI features LinkedInify PWA Privacy-First Browser-based encryption toolkit with education De-Encrypt Hub Security Crypto Tools Comprehensive Laravel app with commit learning Laravel Learning Education PHP Platform Modern Django 5.1 with code quality focus Django Learning Education Python Platform Complete building management solution with resident info, bills, import/export & PDF download Building Management PWA Multi-Language Modern Snakes & Ladders with nautical theme Fish & Boat Game Game PWA Game Vue 3 TypeScript boilerplate with modern tooling Vue3 Boilerplate Boilerplate Production Ready Enterprise-grade TypeScript full-stack boilerplate NestJS TypeScript Full-Stack Monorepo Professional portfolio with responsive design Personal Portfolio Portfolio React Website Real-time chat with WebSocket and background tasks Text Bomb Chat Real-time Django Chat Pluggable and trainable AI chat bot AI Mate ChatBot AI ChatBot Pluggable Shopify AI chatbot to ease merchant tasks Order Genie Shopify Extension AI-powered image generation mobile"
     },
     {
       "anchor": "sliders",
-      "title": "Hello, I'm Mir Mursalin Ankur",
+      "title": "Mir Mursalin Ankur — Hello, I'm Mir Mursalin AnkurHello, I'm Mir Mursalin Ankur",
       "url": "https://encryptioner.github.io/#sliders",
       "text": "platform PixelsCraft AI Mobile Image App Telephony platform modernization project Second Line Legacy TypeScript Video collaboration platform with AI scoring Daency Platform Real-time AI Scoring Stock monitoring with portfolio management Daily Stocks FinTech Vue 3 Comprehensive ERP with e-commerce integration Bikribatta ERP Enterprise Vue 3 ERP Complete Claude Code configuration guide for production teams Claude Code Blueprint AI & DevTools Production Guide Inside Bangladesh's software industry — companies, models, and opportunities BD Software Industry Industry 21 min read The complete guide to software business models Software Business Models Business 20 min read Practical guide for developers navigating Bangladesh's software industry BD Developer Guide Career 10 min read A practical guide to publishing NPM packages with updated 2025 practices Publishing First NPM Package Guide Real-world Guide Step-by-step guide to building shell in C Build Your Own Shell Tutorial 7 min read Integrating Bitbucket MCP with Cursor IDE Bitbucket MCP Guide DevTools 26 Reactions Control sheet access for form submitters only Google Sheets Access Automation 6 min read Go-to engineering newsletters summarized Engineering Newsletters Career 30+ Resources List newsletters filling up Gmail with script Gmail Newsletter List Automation 4 min read Why pnpm is better than npm for Node.js pnpm Package Manager Node.js 4 min read Streamlining development with smart tools Automation of Daily Workflow Workflow Slide Deck Understanding fundamentals by building"
     },
     {
       "anchor": "sliders",
-      "title": "Hello, I'm Mir Mursalin Ankur",
+      "title": "Mir Mursalin Ankur — Hello, I'm Mir Mursalin AnkurHello, I'm Mir Mursalin Ankur",
       "url": "https://encryptioner.github.io/#sliders",
       "text": "them Hands-On Coding: Basic Tools Tutorial Slide Deck Slide deck on AI token economics — better results, fewer tokens Token Economics AI Slide Deck Multi-account, multi-LLM setup routed behind one shared harness Many Accounts, One Harness DevTools Slide Deck Local-first git & file diffs with AI review Branchdiff Features Feature Tour Slide Deck Branchdiff's local diff cockpit — unified & split diffs, fully in-browser Local Diff Cockpit Feature Deck Slide Deck Browser-only, offline-first PWA to calculate GPA and CGPA for Bangladesh honours-level programmes CGPA Calculator · Bangladesh Education Offline PWA Private, offline-friendly electricity usage calculator — device-by-device kWh, history, and PDF export in English & বাংলা Electricity Calculator Utility kWh Estimator Umbrella GitHub Pages hub hosting small, focused web apps — independent source, independent release Public Websites Hub Web Apps Hub"
     },
     {
       "anchor": "page-work",
-      "title": "Hello, I'm Mir Mursalin Ankur",
+      "title": "Mir Mursalin Ankur — Hello, I'm Mir Mursalin AnkurHello, I'm Mir Mursalin Ankur",
       "url": "https://encryptioner.github.io/#page-work",
       "text": "Featured Company Projects"
     },
     {
       "anchor": "biddaan",
-      "title": "Biddaan",
+      "title": "Mir Mursalin Ankur — Biddaan",
       "url": "https://encryptioner.github.io/#biddaan",
-      "text": "Biddaan 2025 - Present • NerdDevs, Dhaka As team lead, transformed existing project into a scalable company product supporting broader audience. Biddaan features multi-company support, subscription plans tied with feature toggles, and seamless delivery. Designed comprehensive admin systems with company payment management, SEO handling for student portals, and subscription-based feature access. Led product decisions and UI/UX flow while maintaining bridge between development, marketing, and support teams. Implemented type safety with comprehensive TypeScript definitions, performance optimization with memory management, and AI-supported marking quizzes for enhanced user experience. TypeScript Node.js Express Vue 3 MongoDB CI/CD S3 CloudFront Multi-Company Architecture Subscription Plans Feature Toggles SEO Management Payment System Team Lead Product Management Read More"
+      "text": "Biddaan 2025 - Present • NerdDevs, Dhaka As team lead, transformed existing project into a scalable company product supporting broader audience. Biddaan features multi-company support, subscription plans tied with feature toggles, and seamless delivery. Designed comprehensive admin systems with company payment management, SEO handling for student portals, and subscription-based feature access. Led product decisions and UI/UX flow while maintaining bridge between development, marketing, and support teams. Implemented type safety with comprehensive TypeScript definitions, performance optimization with memory management, and AI-supported marking quizzes for enhanced user experience. More about this project TypeScript Node.js Express Vue 3 React MongoDB PostgreSQL CI/CD S3 CloudFront Multi-Company Architecture Subscription Plans Feature Toggles SEO Management Payment System Team Lead Product Management Read More"
     },
     {
       "anchor": "ai-chat-bot---shopify-others",
-      "title": "AI Chat Bot - Shopify & Others",
+      "title": "Mir Mursalin Ankur — AI Chat Bot - Shopify & Others",
       "url": "https://encryptioner.github.io/#ai-chat-bot---shopify-others",
-      "text": "AI Chat Bot - Shopify & Others 2025 - Present • NerdDevs, Dhaka As team lead, guided multiple chatbot related project from start to finish, conducting R&D for optimal approach. Order Genie is a pluggable & trainable AI chatbot system designed for Shopify stores. Initially planned WhatsApp integration, but pivoted to AI solution due to API pricing and setup complexity. Built sample chat widget extension for customer interactions, implemented chat backend with testing and streaming response support. Developed file upload system for AI training, knowledge base modification options, and comprehensive admin embedded app. Added MCP integration with Bitbucket and thorough documentation for future development. I've worked on another AI Chat Bot project, where any company related data can be used to train and easily pluggable to any website by simple source script TypeScript Node.js PNPM Workspaces Shopify Extensions AI Integration Chat Widget File Upload Knowledge Base Streaming Response R&D MCP Integration Bitbucket MCP Pluggable Trainable Team Lead Read More"
+      "text": "AI Chat Bot - Shopify & Others 2025 - Present • NerdDevs, Dhaka As team lead, guided multiple chatbot related project from start to finish, conducting R&D for optimal approach. Order Genie is a pluggable & trainable AI chatbot system designed for Shopify stores. Initially planned WhatsApp integration, but pivoted to AI solution due to API pricing and setup complexity. Built sample chat widget extension for customer interactions, implemented chat backend with testing and streaming response support. Developed file upload system for AI training, knowledge base modification options, and comprehensive admin embedded app. Added MCP integration with Bitbucket and thorough documentation for future development. I've worked on another AI Chat Bot project, where any company related data can be used to train and easily pluggable to any website by simple source script More about this project TypeScript Node.js PNPM Workspaces Shopify Extensions AI Integration Chat Widget File Upload Knowledge Base Streaming Response R&D MCP Integration Bitbucket MCP Pluggable Trainable Team Lead Read More"
     },
     {
       "anchor": "ai-mate---gpt-chatpixelscraft",
-      "title": "AI Mate - GPT chatPixelsCraft",
+      "title": "Mir Mursalin Ankur — AI Mate - GPT chatPixelsCraft",
       "url": "https://encryptioner.github.io/#ai-mate---gpt-chatpixelscraft",
-      "text": "AI Mate - GPT chat PixelsCraft February 2023 - December 2024 • NerdDevs, Dhaka As a leading member of a motivated team, worked on key challenges of these apps to reach thousands of active users. AI Mate - GPT chat is an advanced AI chat assistant powered by chatGPT. I have worked on developing this project from scratch. Solved various challenges for fronted, backend, deployment, and release using `Flutter`, `VueJS`,` NodeJs`, `Firebase`, `WebSocket`, `Pipeline`, `AWS`, `Nginx`, `Play Store`, `App Store`, etc. The implementation is battle-tasted with growing subscribed users with an easily maintainable codebase. PixelsCraft minimizes designing pain for logos, festival cards, artwork, memes, etc. with AI image generator from simple texts. My work and guidance helped the team to quickly ship the app to end users using cutting-edge technologies and best practices. TypeScript JavaScript Flutter Dart NodeJS ExpressJS MongoDB Redis Artificial Intelligence iOS App Store Push Notifications VueJS 3 Tailwind CSS AWS S3 CloudFront Nginx CI/CD Anonymous Login Graphics Design Best Practices Read More Show 3 More · Show Remaining ( 6 )"
+      "text": "AI Mate - GPT chat PixelsCraft February 2023 - December 2024 • NerdDevs, Dhaka As a leading member of a motivated team, worked on key challenges of these apps to reach thousands of active users. AI Mate - GPT chat is an advanced AI chat assistant powered by chatGPT. I have worked on developing this project from scratch. Solved various challenges for fronted, backend, deployment, and release using `Flutter`, `VueJS`,` NodeJs`, `Firebase`, `WebSocket`, `Pipeline`, `AWS`, `Nginx`, `Play Store`, `App Store`, etc. The implementation is battle-tasted with growing subscribed users with an easily maintainable codebase. PixelsCraft minimizes designing pain for logos, festival cards, artwork, memes, etc. with AI image generator from simple texts. My work and guidance helped the team to quickly ship the app to end users using cutting-edge technologies and best practices. More about this project TypeScript JavaScript Flutter Dart NodeJS ExpressJS MongoDB Redis Artificial Intelligence iOS App Store Push Notifications VueJS 3 Tailwind CSS AWS S3 CloudFront Nginx CI/CD Anonymous Login Graphics Design Best Practices Read More Show 3 More · Show Remaining ( 6 )"
     },
     {
       "anchor": "page-other-projects",
-      "title": "AI Mate - GPT chatPixelsCraft",
+      "title": "Mir Mursalin Ankur — AI Mate - GPT chatPixelsCraft",
       "url": "https://encryptioner.github.io/#page-other-projects",
       "text": "Featured Personal Projects"
     },
     {
       "anchor": "public-websites",
-      "title": "Public Websites",
+      "title": "Mir Mursalin Ankur — Public Websites",
       "url": "https://encryptioner.github.io/#public-websites",
-      "text": "Public Websites 2026 Umbrella GitHub Pages hub that hosts multiple small, focused web apps under one deployment. Features a directory grid of small apps, an 'Any Page' viewer that renders any public HTML URL for presentation or demo, a Showcase of broader work, and a Blog & Presentations section. Vanilla JavaScript HTML CSS ES Modules GitHub Pages GitHub Actions Static Site Any Page Viewer Live GitHub"
+      "text": "Public Websites 2026 Umbrella GitHub Pages hub that hosts multiple small, focused web apps under one deployment. Features a directory grid of small apps including the DPDC Bill Viewer (every DPDC electricity bill in the browser), an 'Any Page' viewer that renders any public HTML URL for presentation or demo, a Showcase of broader work, and a Blog & Presentations section. Vanilla JavaScript HTML CSS ES Modules GitHub Pages GitHub Actions Static Site Any Page Viewer Live GitHub"
     },
     {
       "anchor": "branchdiff",
-      "title": "BranchDiff",
+      "title": "Mir Mursalin Ankur — BranchDiff",
       "url": "https://encryptioner.github.io/#branchdiff",
       "text": "BranchDiff 2025 Visual git diff viewer that runs entirely in your browser. Compare branches, files, and commits with AI-supported code review, persistent threads, and GitHub & Bitbucket sync. 100% local with no cloud dependency and zero telemetry — your code never leaves your machine. TypeScript React SQLite AI Code Review Git GitHub Bitbucket Developer Tools Live GitHub"
     },
     {
       "anchor": "browser-ide",
-      "title": "Browser IDE",
+      "title": "Mir Mursalin Ankur — Browser IDE",
       "url": "https://encryptioner.github.io/#browser-ide",
       "text": "Browser IDE 2025 Full-featured VS Code alternative running entirely in the browser with AI capabilities. Provides a familiar development environment with file management, syntax highlighting, and intelligent code assistance — no installation required. TypeScript React Monaco Editor AI WebContainer Vite Developer Tools Live GitHub Show 3 More · Show Remaining ( 19 )"
     },
     {
-      "anchor": "mir-mursalin-ankur",
-      "title": "Mir Mursalin Ankur",
-      "url": "https://encryptioner.github.io/#mir-mursalin-ankur",
-      "text": "Mir Mursalin Ankur /mir-mur-salin-an-kur/ Hi there ✌️ nice to meet you! I'm a Lead Full-Stack and AI Engineer at NerdDevs based in Dhaka, Bangladesh. I'm an enthusiastic Solution Architect with a passion for solving challenging problems and taking things one step ahead. I'm well acquainted with various web & mobile software development tech & research methods as well as frontend , backend , database , testing and cloud technologies . I have always been a firm believer in solving problems with passion and care for long-term support. Therefore, I strive to follow best software development approach for developers & all stakeholders. For software development, I primarily code in Typescript & Python . For the backend and frontend, I mostly use NodeJs , VueJs , MongoDB, and other tools related to this ecosystem. For mobile apps I prefer Flutter . I try to automate the developments with CI/CD and am fluent with the AWS ecosystem . I believe in continuous learning. I learn through multiple blogs, weekly newsletters, and social and tech platforms. It's in my nature to lead my team for betterment. I thrive to learn from people and challenges. I enjoy helping people and sharing my knowledge. With different responsibilities, my scope for competitive programming has reduced. But it is my first love and occasionally solve problems on different platforms."
+      "anchor": "mir-mursalin-ankur-2",
+      "title": "Mir Mursalin Ankur — Mir Mursalin Ankur",
+      "url": "https://encryptioner.github.io/#mir-mursalin-ankur-2",
+      "text": "Mir Mursalin Ankur /mir-mur-salin-an-kur/ Hi there ✌️ nice to meet you! I'm a Lead Full-Stack & AI Engineer at NerdDevs based in Dhaka, Bangladesh. I'm an enthusiastic Solution Architect and AI Strategist with a passion for solving challenging problems and taking things one step ahead. I'm well acquainted with various web & mobile software development tech & research methods as well as frontend , backend , database , testing and cloud technologies . I have always been a firm believer in solving problems with passion and care for long-term support. Therefore, I strive to follow best software development approach for developers & all stakeholders. For software development, I primarily code in Typescript & Python . For the backend and frontend, I mostly use NodeJs , VueJs , MongoDB, and other tools related to this ecosystem. For mobile apps I prefer Flutter . I try to automate the developments with CI/CD and am fluent with the AWS ecosystem . On the AI side, I help teams decide where LLMs genuinely help, then build it: chatbots, embeddings and AI-assisted tools, with the rules, skills, loops and guardrails that keep them reliable. I believe in continuous learning. I learn through multiple blogs, weekly newsletters, and social and tech platforms. It's in my nature to lead my team for betterment. I thrive to learn"
     },
     {
-      "anchor": "mir-mursalin-ankur",
-      "title": "Mir Mursalin Ankur",
-      "url": "https://encryptioner.github.io/#mir-mursalin-ankur",
-      "text": "In my free time, I love to travel 🌏, play cricket 🏏, read books 📖, watch movies 🎥, listen to songs 🎵, explore neighborhoods through food, and occasionally bring out my inner photographer 📸. Also, did someone say hiking? 🏔️"
+      "anchor": "mir-mursalin-ankur-2",
+      "title": "Mir Mursalin Ankur — Mir Mursalin Ankur",
+      "url": "https://encryptioner.github.io/#mir-mursalin-ankur-2",
+      "text": "from people and challenges. I enjoy helping people and sharing my knowledge. With different responsibilities, my scope for competitive programming has reduced. But it is my first love and occasionally solve problems on different platforms. In my free time, I love to travel 🌏, play cricket 🏏, read books 📖, watch movies 🎥, listen to songs 🎵, explore neighborhoods through food, and occasionally bring out my inner photographer 📸. Also, did someone say hiking? 🏔️"
     },
     {
-      "anchor": "accordion-button-9",
-      "title": "Education",
-      "url": "https://encryptioner.github.io/#accordion-button-9",
+      "anchor": "accordion-button-20",
+      "title": "Mir Mursalin Ankur — Education",
+      "url": "https://encryptioner.github.io/#accordion-button-20",
       "text": "Institute of Business Administration, University of Dhaka Advanced Certificate for Management Professionals (ACMP 4.0) Mar 2025 - Jun 2025 An executive training program designed for experienced IT professionals to prepare them for the Industrial Revolution 4.0"
     },
     {
-      "anchor": "accordion-panel-9",
-      "title": "Education",
-      "url": "https://encryptioner.github.io/#accordion-panel-9",
+      "anchor": "accordion-panel-20",
+      "title": "Mir Mursalin Ankur — Education",
+      "url": "https://encryptioner.github.io/#accordion-panel-20",
       "text": "Short Intake-7 proved to be highly effective"
     },
     {
-      "anchor": "accordion-button-10",
-      "title": "Education",
-      "url": "https://encryptioner.github.io/#accordion-button-10",
+      "anchor": "accordion-button-21",
+      "title": "Mir Mursalin Ankur — Education",
+      "url": "https://encryptioner.github.io/#accordion-button-21",
       "text": "Rajshahi University of Engineering & Technology, Rajshahi (RUET) Bachelor of Science in Computer Science & Engineering April 2014 - December 2018"
     },
     {
       "anchor": "first-point-edu-1",
-      "title": "Education",
+      "title": "Mir Mursalin Ankur — Education",
       "url": "https://encryptioner.github.io/#first-point-edu-1",
       "text": "Problem Solving: Leetcode , UVa , LightOJ , Codeforces"
     },
     {
-      "anchor": "accordion-panel-10",
-      "title": "Education",
-      "url": "https://encryptioner.github.io/#accordion-panel-10",
+      "anchor": "accordion-panel-21",
+      "title": "Mir Mursalin Ankur — Education",
+      "url": "https://encryptioner.github.io/#accordion-panel-21",
       "text": "Courses: Data Structures, OOP, Algorithms, Software Engineering, Computer Networks, Artificial Intelligence etc. CGPA: 3.25/4.0"
     },
     {
-      "anchor": "accordion-button-11",
-      "title": "Certifications",
-      "url": "https://encryptioner.github.io/#accordion-button-11",
+      "anchor": "accordion-button-22",
+      "title": "Mir Mursalin Ankur — Certifications",
+      "url": "https://encryptioner.github.io/#accordion-button-22",
       "text": "Coursera Multiple Specializations 2017 - 2020 Deep Learning Specialization"
     },
     {
-      "anchor": "accordion-panel-11",
-      "title": "Certifications",
-      "url": "https://encryptioner.github.io/#accordion-panel-11",
+      "anchor": "accordion-panel-22",
+      "title": "Mir Mursalin Ankur — Certifications",
+      "url": "https://encryptioner.github.io/#accordion-panel-22",
       "text": "Agile Development Specialization Big Data Specialization"
     },
     {
-      "anchor": "accordion-button-12",
-      "title": "Certifications",
-      "url": "https://encryptioner.github.io/#accordion-button-12",
+      "anchor": "accordion-button-23",
+      "title": "Mir Mursalin Ankur — Certifications",
+      "url": "https://encryptioner.github.io/#accordion-button-23",
       "text": "Sololearn Multiple Technologies 2018 - 2024"
     },
     {
-      "anchor": "accordion-panel-12",
-      "title": "Certifications",
-      "url": "https://encryptioner.github.io/#accordion-panel-12",
+      "anchor": "accordion-panel-23",
+      "title": "Mir Mursalin Ankur — Certifications",
+      "url": "https://encryptioner.github.io/#accordion-panel-23",
       "text": "Go, Java, PHP, C# Machine Learning"
     },
     {
-      "anchor": "accordion-button-13",
-      "title": "Experiences",
-      "url": "https://encryptioner.github.io/#accordion-button-13",
+      "anchor": "accordion-button-24",
+      "title": "Mir Mursalin Ankur — Experiences",
+      "url": "https://encryptioner.github.io/#accordion-button-24",
       "text": "NerdDevs Ltd. Lead Software Engineer (Full-Stack) January 2024 - Present Responsibilities: • Lead multiple high-impact projects from concept to production • Design scalable architectures and establish engineering standards • Conduct technical sessions and mentor junior developers and interns"
     },
     {
-      "anchor": "accordion-panel-13",
-      "title": "Experiences",
-      "url": "https://encryptioner.github.io/#accordion-panel-13",
+      "anchor": "accordion-panel-24",
+      "title": "Mir Mursalin Ankur — Experiences",
+      "url": "https://encryptioner.github.io/#accordion-panel-24",
       "text": "Impact: • Delivered platforms serving 250K+ students • Implemented zero-downtime deployment standards • Led comprehensive system migrations and modernization efforts • Presented technical sessions on automation and application development"
     },
     {
-      "anchor": "accordion-button-14",
-      "title": "Experiences",
-      "url": "https://encryptioner.github.io/#accordion-button-14",
+      "anchor": "accordion-button-25",
+      "title": "Mir Mursalin Ankur — Experiences",
+      "url": "https://encryptioner.github.io/#accordion-button-25",
       "text": "NerdDevs Ltd. Senior Software Engineer (Full-Stack) January 2022 - December 2023"
     },
     {
       "anchor": "first-point-professional-experience-2",
-      "title": "Experiences",
+      "title": "Mir Mursalin Ankur — Experiences",
       "url": "https://encryptioner.github.io/#first-point-professional-experience-2",
       "text": "Responsibilities: • Design scalable architectures and lead requirement analysis • Guide teams through complex project implementations • Define engineering standards and conduct code reviews"
     },
     {
-      "anchor": "accordion-panel-14",
-      "title": "Experiences",
-      "url": "https://encryptioner.github.io/#accordion-panel-14",
+      "anchor": "accordion-panel-25",
+      "title": "Mir Mursalin Ankur — Experiences",
+      "url": "https://encryptioner.github.io/#accordion-panel-25",
       "text": "Impact: • Launched AI-powered platforms serving 200k+ users • Pioneered embeddable AI chat widgets for multi-company deployment • Delivered professional mobile applications to App Store and Play Store • Established comprehensive testing infrastructure and CI/CD pipelines"
     },
     {
-      "anchor": "accordion-button-15",
-      "title": "Experiences",
-      "url": "https://encryptioner.github.io/#accordion-button-15",
+      "anchor": "accordion-button-26",
+      "title": "Mir Mursalin Ankur — Experiences",
+      "url": "https://encryptioner.github.io/#accordion-button-26",
       "text": "NerdDevs Ltd. Software Engineer (Full-Stack) March 2019 - December 2021"
     },
     {
       "anchor": "first-point-professional-experience-1",
-      "title": "Experiences",
+      "title": "Mir Mursalin Ankur — Experiences",
       "url": "https://encryptioner.github.io/#first-point-professional-experience-1",
       "text": "Responsibilities: • Explore diverse projects across multiple technology stacks • Work on both legacy systems and greenfield projects • Deliver maintainable solutions aligned with business needs"
     },
     {
-      "anchor": "accordion-panel-15",
-      "title": "Experiences",
-      "url": "https://encryptioner.github.io/#accordion-panel-15",
+      "anchor": "accordion-panel-26",
+      "title": "Mir Mursalin Ankur — Experiences",
+      "url": "https://encryptioner.github.io/#accordion-panel-26",
       "text": "Impact: • Built comprehensive government traffic management solutions • Led comprehensive modernization of old ERP systems • Built real-time collaboration platforms during pandemic • Created comprehensive e-commerce platform from scratch"
     },
     {
       "anchor": "programming-skills",
-      "title": "Programming Skills",
+      "title": "Mir Mursalin Ankur — Programming Skills",
       "url": "https://encryptioner.github.io/#programming-skills",
-      "text": "Programming Skills Language Typescript JavaScript C/C++ Python Go Dart Java PHP Backend NodeJS ExpressJS WebSocket Logger NestJS Tensorflow Flask Django Laravel Frontend VueJS (2 & 3) BackboneJS React JS Tailwind CSS Vuetify Bootstrap jQuery WebRTC Webpack Vite Material UI CSS HTML Bower Babel i18n Mobile Apps Flutter React Native Java (Android) Firebase App Store Play Store Android iOS Push Notification Databases MongoDB MySQL PostgreSQL SQLite Redis Blockchain Tools Shopify Agile (Scrum) Git pnpm Yarn npm ESLint Figma Canva Slack Postman Grunt Jupyter Latex VScode Matlab CI/CD AWS Heroku Render Jenkins Nginx Jira Trello Bitbucket GitHub Bash SSH Environment Docker Unix Testing Jest Mocha"
+      "text": "Programming Skills Language Typescript JavaScript C/C++ Python Go Dart Java PHP Backend NodeJS ExpressJS WebSocket Logger NestJS Tensorflow Flask Django Laravel REST APIs Microservices BullMQ Frontend VueJS (2 & 3) BackboneJS React JS Tailwind CSS Vuetify Redux Bootstrap jQuery WebRTC Webpack Vite Material UI CSS HTML Bower Babel i18n Mobile Apps Flutter React Native Java (Android) Firebase App Store Play Store Android iOS Push Notification Databases MongoDB MySQL PostgreSQL SQLite Redis Blockchain Tools Shopify Agile (Scrum) Git pnpm Yarn npm ESLint Figma Canva Slack Postman Grunt Jupyter Latex VScode Matlab CI/CD AWS Heroku Render Jenkins Nginx Jira Trello Bitbucket GitHub Bash SSH Kubernetes Datadog Environment Docker Unix Testing Jest Mocha"
     },
     {
       "anchor": "extra-curricular-activity",
-      "title": "Extra Curricular Activity",
+      "title": "Mir Mursalin Ankur — Extra Curricular Activity",
       "url": "https://encryptioner.github.io/#extra-curricular-activity",
       "text": "Extra Curricular Activity"
     },
     {
-      "anchor": "accordion-button-16",
-      "title": "Extra Curricular Activity",
-      "url": "https://encryptioner.github.io/#accordion-button-16",
+      "anchor": "accordion-button-27",
+      "title": "Mir Mursalin Ankur — Extra Curricular Activity",
+      "url": "https://encryptioner.github.io/#accordion-button-27",
       "text": "Greater Kushtia Association of RUET President 2017 - 18"
     },
     {
-      "anchor": "accordion-button-17",
-      "title": "Extra Curricular Activity",
-      "url": "https://encryptioner.github.io/#accordion-button-17",
+      "anchor": "accordion-button-28",
+      "title": "Mir Mursalin Ankur — Extra Curricular Activity",
+      "url": "https://encryptioner.github.io/#accordion-button-28",
       "text": "RUET Sahitto Songho Organizing Secretary 2017 - 18"
     },
     {
-      "anchor": "accordion-button-18",
-      "title": "Extra Curricular Activity",
-      "url": "https://encryptioner.github.io/#accordion-button-18",
+      "anchor": "accordion-button-29",
+      "title": "Mir Mursalin Ankur — Extra Curricular Activity",
+      "url": "https://encryptioner.github.io/#accordion-button-29",
       "text": "RUET Shomanupatik - A Voluntary Organization Volunteer 2014 - 18"
     },
     {
-      "anchor": "accordion-button-19",
-      "title": "Extra Curricular Activity",
-      "url": "https://encryptioner.github.io/#accordion-button-19",
+      "anchor": "accordion-button-30",
+      "title": "Mir Mursalin Ankur — Extra Curricular Activity",
+      "url": "https://encryptioner.github.io/#accordion-button-30",
       "text": "RUET Analytical Programming Lab Member 2014 - 18"
     },
     {
-      "anchor": "accordion-button-20",
-      "title": "Extra Curricular Activity",
-      "url": "https://encryptioner.github.io/#accordion-button-20",
+      "anchor": "accordion-button-31",
+      "title": "Mir Mursalin Ankur — Extra Curricular Activity",
+      "url": "https://encryptioner.github.io/#accordion-button-31",
       "text": "Astronomy & Science Society of RUET (ASSR) Member 2014 - 15"
     },
     {
       "anchor": "blog",
-      "title": "Blog",
+      "title": "Mir Mursalin Ankur — Blog",
       "url": "https://encryptioner.github.io/#blog",
-      "text": "Blog DEV Community Medium"
+      "text": "Blog Ankur's Writings DEV Community Medium"
     },
     {
-      "anchor": "competitive-programming",
-      "title": "Competitive Programming",
-      "url": "https://encryptioner.github.io/#competitive-programming",
+      "anchor": "competitive-programming-2",
+      "title": "Mir Mursalin Ankur — Competitive Programming",
+      "url": "https://encryptioner.github.io/#competitive-programming-2",
       "text": "Competitive Programming LeetCode , Codeforces , UVa ACM ICPC Regional '15, '16 NCPC Preliminary 2015-'17 SAY HI"
     },
     {
       "anchor": "mirankurruet13gmailcom",
-      "title": "mir.ankur.ruet13@gmail.com",
+      "title": "Mir Mursalin Ankur — mir.ankur.ruet13@gmail.com",
       "url": "https://encryptioner.github.io/#mirankurruet13gmailcom",
       "text": "mir.ankur.ruet13@gmail.com If you want to know more about my experiences and journey, or just talk in general, get in touch! ✌️ Resume This site is hand-crafted, with care by me. ☕ Buy me a coffee © 2026 All rights reserved."
     }
